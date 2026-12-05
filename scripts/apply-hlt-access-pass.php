@@ -9,6 +9,9 @@ if ( ! $backup_dir || ! is_writable( $backup_dir ) || 0 === strpos( $backup_dir 
     WP_CLI::error( 'Provide a writable backup directory outside the web root.' );
 }
 $id = 526;
+if ( ! function_exists( 'Avia_Builder' ) || ! class_exists( 'ShortcodeHelper' ) ) {
+    WP_CLI::error( 'Load the Enfold theme to rebuild its layout index (omit --skip-themes).' );
+}
 $post = get_post( $id );
 $clean = get_post_meta( $id, '_aviaLayoutBuilderCleanData', true );
 $section = file_get_contents( __DIR__ . '/hlt-access-pass.avia.txt' );
@@ -35,8 +38,15 @@ if ( is_wp_error( $result ) ) {
     WP_CLI::error( $result->get_error_message() );
 }
 update_post_meta( $id, '_aviaLayoutBuilderCleanData', wp_slash( $updated_clean ) );
-foreach ( array( '_avia_builder_shortcode_tree', '_av_css_styles', '_avia_sc_parser_state' ) as $key ) {
+foreach ( array( '_av_css_styles', '_avia_sc_parser_state' ) as $key ) {
     delete_post_meta( $id, $key );
+}
+// Enfold checks this index before rendering the first full-width section.
+// Removing it without rebuilding nests the whole page in a narrow container.
+$tree = ShortcodeHelper::build_shortcode_tree( $updated_clean );
+Avia_Builder()->save_shortcode_tree( $id, $tree );
+if ( empty( $tree[0]['tag'] ) || 'av_section' !== $tree[0]['tag'] ) {
+    WP_CLI::error( 'Unexpected first layout element. Restore from: ' . $backup );
 }
 clean_post_cache( $id );
 if ( trim( get_post_meta( $id, '_aviaLayoutBuilderCleanData', true ) ) !== trim( $updated_clean ) || get_post( $id )->post_content !== $updated_content ) {
