@@ -1,0 +1,139 @@
+[av_section min_height='' padding='no-padding' shadow='no-border-styling' bottom_border='no-border-styling' color='main_color' background='bg_color' custom_bg='#ff5e00' id='hlt-access-pass' custom_class='hlt-access-pass' aria_label='Acceso a la resistencia: código de descuento' av_uid='av-mqwv3gxi' sc_version='1.0']
+[av_two_third first vertical_alignment='av-align-middle' custom_class='hlt-access-story' av_uid='av-hlt-pass-story' sc_version='1.0']
+[av_textblock font_color='custom' color='#f8f5ed' custom_class='hlt-access-message' av_uid='av-hlt-pass-message' sc_version='1.0']
+<p class="hlt-access-eyebrow">:: ACCESO A LA RESISTENCIA</p>
+<div class="hlt-access-headline">
+<h2>DESBLOQUEA TU FRECUENCIA CON UN <strong>11% OFF</strong></h2>
+<div class="hlt-access-seal" aria-hidden="true"><span>11%</span><span>OFF</span></div>
+</div>
+<p class="hlt-access-description">Las piezas de la cápsula AMULETUM son limitadas. Utiliza tu llave de acceso en la primera adquisición y asegura tu indumentaria antes de que el stock se extinga.</p>
+[/av_textblock]
+[/av_two_third]
+[av_one_third vertical_alignment='av-align-middle' custom_class='hlt-access-code' av_uid='av-hlt-pass-code' sc_version='1.0']
+[av_heading heading='CÓDIGO DE INICIACIÓN' tag='h3' style='' padding='0' color='custom-color-heading' custom_font='#f8f5ed' custom_class='hlt-access-code-heading' av_uid='av-hlt-pass-label' sc_version='1.0'][/av_heading]
+[av_textblock custom_class='hlt-access-value-wrap' av_uid='av-hlt-pass-value' sc_version='1.0']
+<p id="hlt-access-value" class="hlt-access-value">HLT11</p>
+[/av_textblock]
+[av_button label='COPIAR CÓDIGO DESCUENTO' icon_select='yes' icon='docs' font='svg_entypo-fontello' icon_hover='' title_attr='Copiar código de descuento HLT11' link='manually,#hlt-access-value' size='large' position='center' color_options='color_options_advanced' btn_color_bg='custom' btn_custom_bg='#ff5e00' btn_color_bg_hover='custom' btn_custom_bg_hover='#ffffff' btn_color_font='custom' btn_custom_font='#ffffff' btn_color_font_hover='custom' btn_custom_font_hover='#111111' custom_class='hlt-access-copy' av_uid='av-hlt-pass-copy' sc_version='1.0']
+[av_codeblock alb_description='Acabado del ticket y copia del código. Estilos limitados a esta sección.' av_uid='av-hlt-pass-behavior' sc_version='1.0']
+<p class="hlt-access-feedback" role="status" aria-live="polite" aria-atomic="true"></p>
+<style>
+#top #hlt-access-pass{--hlt-pass-orange:#ff5e00;--hlt-pass-paper:#f8f5ed;background:var(--hlt-pass-orange);border:0;}
+#top #hlt-access-pass>.container{width:92%;max-width:1560px;padding:42px 0;}
+#top #hlt-access-pass .content{padding:0;}
+#top #hlt-access-pass .entry-content-wrapper{position:relative;display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);align-items:stretch;gap:0;isolation:isolate;background:#101010;color:var(--hlt-pass-paper);}
+#top #hlt-access-pass .entry-content-wrapper:before,#top #hlt-access-pass .entry-content-wrapper:after{content:"";position:absolute;z-index:2;top:0;bottom:0;width:30px;pointer-events:none;background:radial-gradient(circle at 0 0,var(--hlt-pass-orange) 0 24px,transparent 25px),radial-gradient(circle at 0 50%,var(--hlt-pass-orange) 0 30px,transparent 31px),radial-gradient(circle at 0 100%,var(--hlt-pass-orange) 0 24px,transparent 25px);}
+#top #hlt-access-pass .entry-content-wrapper:before{left:0;}
+#top #hlt-access-pass .entry-content-wrapper:after{right:0;transform:scaleX(-1);}
+#top #hlt-access-pass .flex_column{float:none;width:auto;min-width:0;margin:0;clear:none;}
+#top #hlt-access-pass .hlt-access-story{padding:34px 32px 36px 64px;align-self:center;}
+#top #hlt-access-pass .hlt-access-code{position:relative;display:flex;flex-direction:column;justify-content:center;padding:32px 64px 32px 38px;}
+#top #hlt-access-pass .hlt-access-code:before{content:"";position:absolute;left:0;top:20px;bottom:20px;width:3px;background:repeating-linear-gradient(to bottom,var(--hlt-pass-paper) 0 10px,transparent 10px 20px);}
+#top #hlt-access-pass .avia_textblock p{margin:0;}
+#top #hlt-access-pass .hlt-access-eyebrow{font-family:var(--enfold-font-family-heading);font-size:clamp(12px,1.15vw,19px);line-height:1.5;margin:0 0 18px;}
+#top #hlt-access-pass .hlt-access-headline{display:grid;grid-template-columns:minmax(0,1fr) clamp(110px,10.5vw,166px);align-items:center;gap:20px;}
+#top #hlt-access-pass .hlt-access-headline h2{color:var(--hlt-pass-paper);font-size:clamp(25px,2.25vw,38px);font-weight:400;line-height:1.17;letter-spacing:-.035em;text-transform:uppercase;margin:0;overflow-wrap:normal;}
+#top #hlt-access-pass .hlt-access-headline h2 strong{display:block;color:var(--hlt-pass-orange);font:inherit;}
+#top #hlt-access-pass .hlt-access-seal{aspect-ratio:1;border:6px solid var(--hlt-pass-orange);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:clamp(29px,3vw,49px);line-height:1.03;transform:rotate(-5deg);color:var(--hlt-pass-paper);}
+#top #hlt-access-pass .hlt-access-seal span:last-child{font-size:.77em;}
+#top #hlt-access-pass .hlt-access-description{margin:20px 0 0;font-size:clamp(13px,1.05vw,16px);line-height:1.65;color:var(--hlt-pass-paper);}
+#top #hlt-access-pass .hlt-access-code-heading{margin:0 0 18px;padding:0;text-align:center;}
+#top #hlt-access-pass .hlt-access-code-heading h3{font-size:clamp(15px,1.35vw,23px);line-height:1.4;color:var(--hlt-pass-paper);letter-spacing:-.025em;}
+#top #hlt-access-pass .special-heading-border{display:none;}
+#top #hlt-access-pass .hlt-access-value{background:var(--hlt-pass-paper);color:#0a0a0a;text-align:center;font-family:Arial,Helvetica,sans-serif;font-size:clamp(30px,4.2vw,72px);font-weight:900;letter-spacing:-.065em;line-height:1.2;padding:8px 12px;border-radius:2px;user-select:all;}
+#top #hlt-access-pass .hlt-access-copy{width:100%;margin:16px 0 0;}
+#top #wrap_all #hlt-access-pass .hlt-access-copy .avia-button{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:60px;margin:0;padding:16px 12px;border:2px solid var(--hlt-pass-orange);border-radius:0;background:var(--hlt-pass-orange);color:#fff;font-family:var(--enfold-font-family-body);font-size:clamp(12px,1.05vw,17px);font-weight:bold;line-height:1.35;box-shadow:none;text-decoration:none;transition:background .15s,color .15s;}
+#top #hlt-access-pass .hlt-access-copy .avia_button_icon{font-size:23px;margin:0;order:2;}
+#top #wrap_all #hlt-access-pass .hlt-access-copy .avia-button:hover{background:var(--hlt-pass-paper);color:#111;opacity:1;}
+#top #hlt-access-pass .hlt-access-copy .avia-button:focus-visible{outline:3px solid var(--hlt-pass-paper);outline-offset:5px;}
+#top #hlt-access-pass .hlt-access-copy svg{fill:currentColor;stroke:currentColor;}
+#top #hlt-access-pass .hlt-access-feedback{position:absolute;bottom:7px;left:38px;right:64px;min-height:18px;margin:0;text-align:center;font-size:12px;line-height:1.4;color:var(--hlt-pass-paper);}
+@media(max-width:1100px) and (min-width:768px){
+#top #hlt-access-pass .hlt-access-story{padding:32px 26px 34px 42px;}
+#top #hlt-access-pass .hlt-access-code{padding:30px 42px 30px 26px;}
+#top #hlt-access-pass .hlt-access-headline{grid-template-columns:minmax(0,1fr) 100px;gap:14px;}
+#top #hlt-access-pass .hlt-access-headline h2{font-size:25px;}
+#top #hlt-access-pass .hlt-access-seal{border-width:4px;font-size:31px;}
+#top #hlt-access-pass .hlt-access-feedback{left:26px;right:42px;}
+}
+@media(max-width:767px){
+#top #hlt-access-pass>.container{width:90%;max-width:560px;padding:28px 0;}
+#top #hlt-access-pass .entry-content-wrapper{display:block;}
+#top #hlt-access-pass .hlt-access-story{padding:30px 30px 28px;}
+#top #hlt-access-pass .hlt-access-eyebrow{font-size:11px;margin-bottom:16px;}
+#top #hlt-access-pass .hlt-access-headline{grid-template-columns:minmax(0,1fr) 88px;gap:14px;}
+#top #hlt-access-pass .hlt-access-headline h2{font-size:clamp(20px,4.7vw,29px);line-height:1.25;}
+#top #hlt-access-pass .hlt-access-seal{font-size:29px;border-width:4px;}
+#top #hlt-access-pass .hlt-access-description{font-size:13px;line-height:1.6;margin-top:18px;}
+#top #hlt-access-pass .hlt-access-code{padding:28px 30px 38px;}
+#top #hlt-access-pass .hlt-access-code:before{left:24px;right:24px;top:0;bottom:auto;width:auto;height:3px;background:repeating-linear-gradient(to right,var(--hlt-pass-paper) 0 10px,transparent 10px 20px);}
+#top #hlt-access-pass .hlt-access-code-heading h3{font-size:16px;}
+#top #hlt-access-pass .hlt-access-value{font-size:clamp(30px,12vw,64px);}
+#top #hlt-access-pass .hlt-access-copy .avia-button{font-size:13px;min-height:56px;}
+#top #hlt-access-pass .hlt-access-feedback{left:30px;right:30px;bottom:10px;}
+#top #hlt-access-pass .entry-content-wrapper:before,#top #hlt-access-pass .entry-content-wrapper:after{width:18px;background:radial-gradient(circle at 0 0,var(--hlt-pass-orange) 0 15px,transparent 16px),radial-gradient(circle at 0 50%,var(--hlt-pass-orange) 0 18px,transparent 19px),radial-gradient(circle at 0 100%,var(--hlt-pass-orange) 0 15px,transparent 16px);}
+}
+@media(max-width:480px){
+#top #hlt-access-pass .hlt-access-story{padding-left:26px;padding-right:26px;}
+#top #hlt-access-pass .hlt-access-headline{grid-template-columns:1fr;}
+#top #hlt-access-pass .hlt-access-headline h2{font-size:23px;}
+#top #hlt-access-pass .hlt-access-seal{width:88px;justify-self:end;margin-top:4px;}
+}
+@media(prefers-reduced-motion:reduce){#top #hlt-access-pass .hlt-access-copy .avia-button{transition:none;}}
+</style>
+<script>
+(function () {
+  function initializeAccessPass() {
+    var section = document.getElementById('hlt-access-pass');
+    if (!section) return;
+    var button = section.querySelector('.hlt-access-copy .avia-button');
+    var value = section.querySelector('#hlt-access-value');
+    var status = section.querySelector('.hlt-access-feedback');
+    if (!button || !value || !status || button.dataset.copyReady) return;
+    button.dataset.copyReady = 'true';
+    var label = button.querySelector('.avia_iconbox_title, .avia-button-text');
+    var originalLabel = label ? label.textContent : '';
+    var timer;
+    function fallbackCopy(code) {
+      var field = document.createElement('textarea');
+      field.value = code;
+      field.setAttribute('readonly', '');
+      field.style.cssText = 'position:fixed;left:-9999px;top:0;';
+      document.body.appendChild(field);
+      field.select();
+      var copied = false;
+      try { copied = document.execCommand('copy'); } finally {
+        field.remove();
+        button.focus({preventScroll: true});
+      }
+      if (!copied) throw new Error('Clipboard unavailable');
+    }
+    button.addEventListener('click', async function (event) {
+      event.preventDefault();
+      var code = value.textContent.trim();
+      if (!code) return;
+      clearTimeout(timer);
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          try { await navigator.clipboard.writeText(code); } catch (error) { fallbackCopy(code); }
+        } else { fallbackCopy(code); }
+        if (label) label.textContent = '¡CÓDIGO COPIADO!';
+        status.textContent = 'Código ' + code + ' copiado.';
+      } catch (error) {
+        if (label) label.textContent = originalLabel;
+        status.textContent = 'Selecciona el código ' + code + ' y cópialo manualmente.';
+      }
+      timer = setTimeout(function () {
+        if (label) label.textContent = originalLabel;
+        status.textContent = '';
+      }, 4000);
+    });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initializeAccessPass, {once: true});
+  } else { initializeAccessPass(); }
+}());
+</script>
+[/av_codeblock]
+[/av_one_third]
+[/av_section]
