@@ -12,9 +12,11 @@
 [av_one_third vertical_alignment='av-align-middle' custom_class='hlt-access-code' av_uid='av-hlt-pass-code' sc_version='1.0']
 [av_heading heading='CÓDIGO DE INICIACIÓN' tag='h3' style='' padding='0' color='custom-color-heading' custom_font='#f8f5ed' custom_class='hlt-access-code-heading' av_uid='av-hlt-pass-label' sc_version='1.0'][/av_heading]
 [av_textblock custom_class='hlt-access-value-wrap' av_uid='av-hlt-pass-value' sc_version='1.0']
-<p id="hlt-access-value" class="hlt-access-value">HLT11</p>
+<p id="hlt-access-value" class="hlt-access-value" data-code="HLT11"><img src="/wp-content/uploads/hlt-coupon/BOTON-HLT11-500PX.webp" width="368" height="93" alt="HLT11" decoding="async" /></p>
 [/av_textblock]
-[av_button label='COPIAR CÓDIGO DESCUENTO' icon_select='yes' icon='docs' font='svg_entypo-fontello' icon_hover='' title_attr='Copiar código de descuento HLT11' link='manually,#hlt-access-value' size='large' position='center' color_options='color_options_advanced' btn_color_bg='custom' btn_custom_bg='#ff5e00' btn_color_bg_hover='custom' btn_custom_bg_hover='#ffffff' btn_color_font='custom' btn_custom_font='#ffffff' btn_color_font_hover='custom' btn_custom_font_hover='#111111' custom_class='hlt-access-copy' av_uid='av-hlt-pass-copy' sc_version='1.0']
+[av_textblock custom_class='hlt-access-copy' av_uid='av-hlt-pass-copy' sc_version='1.0']
+<p><a class="avia-button" href="#hlt-access-value" role="button" aria-label="Copiar código de descuento HLT11"><img src="/wp-content/uploads/hlt-coupon/BOTON-COPIAR-500PX.webp" width="384" height="64" alt="COPIAR CÓDIGO DESCUENTO" decoding="async" /></a></p>
+[/av_textblock]
 [av_codeblock alb_description='Acabado del ticket y copia del código. Estilos limitados a esta sección.' av_uid='av-hlt-pass-behavior' sc_version='1.0']
 <p class="hlt-access-feedback" role="status" aria-live="polite" aria-atomic="true"></p>
 <style>
@@ -80,6 +82,12 @@
 #top #hlt-access-pass .hlt-access-seal{width:88px;justify-self:end;margin-top:4px;}
 }
 @media(prefers-reduced-motion:reduce){#top #hlt-access-pass .hlt-access-copy .avia-button{transition:none;}}
+
+#top #hlt-access-pass .hlt-access-value{background:#ffffff;padding:12px 16px;border-radius:2px;line-height:0;}
+#top #hlt-access-pass .hlt-access-value img{display:block;width:100%;max-width:368px;height:auto;margin:0 auto;}
+#top #wrap_all #hlt-access-pass .hlt-access-copy .avia-button{padding:8px 0;border:0;background:var(--hlt-pass-orange);min-height:48px;max-width:none;margin:0 auto;}
+#top #hlt-access-pass .hlt-access-copy img{display:block;width:100%;max-width:384px;height:auto;margin:0 auto;}
+#top #wrap_all #hlt-access-pass .hlt-access-copy .avia-button:hover{background:var(--hlt-pass-orange);opacity:.85;}
 </style>
 <script>
 (function () {
@@ -91,8 +99,6 @@
     var status = section.querySelector('.hlt-access-feedback');
     if (!button || !value || !status || button.dataset.copyReady) return;
     button.dataset.copyReady = 'true';
-    var label = button.querySelector('.avia_iconbox_title, .avia-button-text');
-    var originalLabel = label ? label.textContent : '';
     var timer;
     function fallbackCopy(code) {
       var field = document.createElement('textarea');
@@ -108,23 +114,26 @@
       }
       if (!copied) throw new Error('Clipboard unavailable');
     }
+    button.addEventListener('keydown', function (event) {
+      if (event.key === ' ') { event.preventDefault(); button.click(); }
+    });
     button.addEventListener('click', async function (event) {
       event.preventDefault();
-      var code = value.textContent.trim();
+      var code = value.dataset.code || value.textContent.trim();
       if (!code) return;
       clearTimeout(timer);
       try {
         if (navigator.clipboard && window.isSecureContext) {
           try { await navigator.clipboard.writeText(code); } catch (error) { fallbackCopy(code); }
         } else { fallbackCopy(code); }
-        if (label) label.textContent = '¡CÓDIGO COPIADO!';
+        button.setAttribute('aria-label', 'Código HLT11 copiado');
         status.textContent = 'Código ' + code + ' copiado.';
       } catch (error) {
-        if (label) label.textContent = originalLabel;
+        button.setAttribute('aria-label', 'Copiar código de descuento HLT11');
         status.textContent = 'Selecciona el código ' + code + ' y cópialo manualmente.';
       }
       timer = setTimeout(function () {
-        if (label) label.textContent = originalLabel;
+        button.setAttribute('aria-label', 'Copiar código de descuento HLT11');
         status.textContent = '';
       }, 4000);
     });
