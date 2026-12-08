@@ -1,0 +1,109 @@
+[av_section padding='no-padding' shadow='no-border-styling' bottom_border='no-border-styling' color='main_color' background='bg_color' custom_bg='#ffffff' id='hlt-contact-hero' av_uid='av-hlt-contact-hero' sc_version='1.0']
+[av_textblock av_uid='av-hlt-contact-intro' sc_version='1.0']
+<h1>ESTABLECER<br>CONTACTO</h1>
+<p class="hlt-contact-intro">SIN INTERMEDIARIOS. SIN ARCHIVOS. SOLO COMUNICACIÓN DIRECTA.</p>
+[/av_textblock]
+[/av_section]
+[av_section padding='no-padding' shadow='no-border-styling' bottom_border='no-border-styling' color='main_color' background='bg_color' custom_bg='#ffffff' id='hlt-contact-grid' av_uid='av-hlt-contact-grid' sc_version='1.0']
+[av_one_half first custom_class='hlt-contact-channels' av_uid='av-hlt-contact-channels' sc_version='1.0']
+[av_codeblock alb_description='Canales directos de Contacto' av_uid='av-hlt-contact-links' sc_version='1.0']
+<p class="hlt-contact-eyebrow">:: LÍNEAS SEGURAS</p>
+<h2>CANALES DE ACCESO</h2>
+<a class="hlt-contact-channel" href="https://wa.me/34659230344" target="_blank" rel="noopener noreferrer" aria-label="Abrir WhatsApp: +34 659 23 03 44"><span><small>LA VÍA RÁPIDA</small><span class="hlt-contact-channel-name">WHATSAPP [DIRECT]</span></span><span class="hlt-contact-channel-icon" aria-hidden="true">&#8599;</span></a>
+<a class="hlt-contact-channel" href="mailto:info@highlovetrip.com"><span><small>CONSULTAS Y ALIANZAS</small><span class="hlt-contact-channel-name">INFO@HIGHLOVETRIP.COM</span></span><span class="hlt-contact-channel-icon" aria-hidden="true">&#9993;</span></a>
+[/av_codeblock]
+[av_textblock custom_class='hlt-contact-documentation' av_uid='av-hlt-contact-documentation' sc_version='1.0']
+<h3>DOCUMENTACIÓN TÉCNICA</h3>
+<p>TODA COMUNICACIÓN ES TRATADA COMO UN ARTEFACTO ÚNICO. AL ENVIAR SEÑAL, ACEPTAS QUE TU INTENCIÓN ES LA ÚNICA HUELLA NECESARIA. NO MANTENEMOS REGISTROS PERSISTENTES MÁS ALLÁ DE LA RESOLUCIÓN DE LA CONSULTA.</p>
+[/av_textblock]
+[av_textblock custom_class='hlt-contact-frequency' av_uid='av-hlt-contact-frequency' sc_version='1.0']
+<img src="/wp-content/uploads/hlt-contact/contact-frequency.png" alt="Formas concéntricas con reflejos violetas y azules" width="512" height="512" loading="lazy" decoding="async" />
+[/av_textblock]
+[/av_one_half]
+[av_one_half custom_class='hlt-contact-form-panel' av_uid='av-hlt-contact-form-panel' sc_version='1.0']
+[av_contact title='' button='ENVIAR SEÑAL' on_send='' sent='Gracias. Tu señal ha sido enviada. Te responderemos lo antes posible.' with_errors='yes' captcha='' email='info@highlovetrip.com' from_email='info@highlovetrip.com' subject='HLT TEAM' autoresponder_email='info@highlovetrip.com' autorespond='' hide_labels='' custom_class='hlt-contact-form' aria_label='Enviar una consulta al equipo HLT' av_uid='av-mohfvtxj' sc_version='1.0']
+[av_contact_field type='text' label='ID_USUARIO / NOMBRE' check='is_empty' width='' av_uid='av-mohfmsqx' sc_version='1.0'][/av_contact_field]
+[av_contact_field type='text' label='COORDENADAS / EMAIL' check='is_email' width='' av_uid='av-mohfn937' sc_version='1.0'][/av_contact_field]
+[av_contact_field type='select' label='NATURALEZA DE LA SEÑAL' options='ADQUISICIÓN SHOP,CONSULTA DE FRECUENCIA,ALIANZA ESTRATÉGICA,ERROR DE ARCHIVO' check='is_empty' width='' av_uid='av-mohfny5v' sc_version='1.0'][/av_contact_field]
+[av_contact_field type='textarea' label='INTENCIÓN / MENSAJE' check='is_empty' width='' av_uid='av-mohft1i3' sc_version='1.0'][/av_contact_field]
+[/av_contact]
+[av_textblock custom_class='hlt-contact-network-status' av_uid='av-hlt-contact-network' sc_version='1.0']
+<p>CANAL DIRECTO CON EL EQUIPO HLT</p>
+[/av_textblock]
+[/av_one_half]
+[/av_section]
+[av_section padding='no-padding' shadow='no-border-styling' bottom_border='no-border-styling' color='main_color' background='bg_color' custom_bg='#1a1c1c' id='hlt-contact-closing' av_uid='av-hlt-contact-closing' sc_version='1.0']
+[av_textblock av_uid='av-hlt-contact-closing-text' sc_version='1.0']
+<p class="hlt-contact-archive">HLT DATA ARCHIVE // 2026</p>
+<h2>AMULETUM ES SOLO EL<br>PRINCIPIO...</h2>
+<p class="hlt-contact-closing-note">NO DEJES RASTRO, SOLO TU INTENCIÓN.</p>
+[/av_textblock]
+[av_codeblock alb_description='Acabado de Contacto, limitado a esta página. Formulario nativo de Enfold.' av_uid='av-hlt-contact-styles' sc_version='1.0']
+<style>
+@font-face{font-family:"HLT Contact Epilogue";src:url('/wp-content/uploads/hlt-contact/Epilogue-Black.ttf') format('truetype');font-style:normal;font-weight:900;font-display:swap;}
+#top.page-id-21 #hlt-contact-hero,#top.page-id-21 #hlt-contact-grid{background:#fff;color:#1a1c1c;border:0;}
+#top.page-id-21 #hlt-contact-hero>.container,#top.page-id-21 #hlt-contact-grid>.container{width:92.5%;max-width:1440px;padding:0;}
+#top.page-id-21 #hlt-contact-hero .content,#top.page-id-21 #hlt-contact-grid .content,#top.page-id-21 #hlt-contact-closing .content{padding:0;}
+#top.page-id-21 #hlt-contact-hero .avia_textblock{padding:54px 0 52px;border-bottom:1px solid #ececec;}
+#top.page-id-21 #hlt-contact-hero h1{font-family:"HLT Contact Epilogue",var(--enfold-font-family-heading),sans-serif;font-weight:900;font-size:clamp(60px,11.3vw,160px);letter-spacing:-.07em;line-height:.9;color:#1a1c1c;margin:0 0 30px;text-transform:uppercase;overflow-wrap:normal;}
+#top.page-id-21 .hlt-contact-intro{font-family:monospace;font-size:clamp(11px,1.1vw,15px);line-height:1.75;letter-spacing:.14em;max-width:660px;color:#666;margin:0;}
+#top.page-id-21 #hlt-contact-grid>.container{padding-top:64px;padding-bottom:64px;}
+#top.page-id-21 #hlt-contact-grid .entry-content-wrapper{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6.2vw,90px);align-items:stretch;}
+#top.page-id-21 #hlt-contact-grid .entry-content-wrapper:before,#top.page-id-21 #hlt-contact-grid .entry-content-wrapper:after{display:none;}
+#top.page-id-21 #hlt-contact-grid .flex_column{float:none;width:auto;min-width:0;margin:0;clear:none;}
+#top.page-id-21 .hlt-contact-eyebrow{font-family:monospace;font-size:9px;letter-spacing:.35em;color:#8f03ff;margin:0 0 16px;}
+#top.page-id-21 .hlt-contact-channels h2{font-family:"HLT Contact Epilogue",var(--enfold-font-family-heading),sans-serif;font-weight:900;font-size:clamp(24px,3.55vw,48px);line-height:1.05;letter-spacing:-.055em;color:#1a1c1c;margin:0 0 30px;}
+#top.page-id-21 a.hlt-contact-channel{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#f3f3f4;color:#101212;text-decoration:none;padding:22px 24px;margin:0 0 14px;min-height:84px;transition:background .15s,color .15s;}
+#top.page-id-21 a.hlt-contact-channel small{display:block;font-family:monospace;font-size:9px;line-height:1.6;letter-spacing:.1em;color:#777;}
+#top.page-id-21 .hlt-contact-channel-name{display:block;font-family:var(--enfold-font-family-body),sans-serif;font-size:clamp(14px,1.7vw,23px);line-height:1.4;overflow-wrap:anywhere;}
+#top.page-id-21 .hlt-contact-channel-icon{font-family:Arial,sans-serif;font-size:30px;line-height:1;flex-shrink:0;}
+#top.page-id-21 a.hlt-contact-channel:hover{background:#2b0053;color:#fff;}
+#top.page-id-21 a.hlt-contact-channel:hover small{color:#ddd;}
+#top.page-id-21 a.hlt-contact-channel:focus-visible{outline:3px solid #ff6b00;outline-offset:3px;}
+#top.page-id-21 .hlt-contact-documentation{border:1px solid #eee;background:#fafafa;padding:28px 30px;margin:48px 0;}
+#top.page-id-21 .hlt-contact-documentation h3{font-family:monospace;font-size:9px;font-weight:400;line-height:1.5;letter-spacing:.08em;color:#777;margin:0 0 20px;}
+#top.page-id-21 .hlt-contact-documentation p{font-family:monospace;font-size:12px;line-height:1.75;color:#1a1c1c;margin:0;}
+#top.page-id-21 .hlt-contact-frequency img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;}
+#top.page-id-21 .hlt-contact-frequency p{margin:0;}
+#top.page-id-21 #hlt-contact-grid .hlt-contact-form-panel{background:#f9f9f9;padding:clamp(28px,3.8vw,52px);}
+#top.page-id-21 .hlt-contact-form{margin:0;}
+#top.page-id-21 .hlt-contact-form fieldset{margin:0;padding:0;}
+#top.page-id-21 .hlt-contact-form .form_element{margin:0 0 40px;}
+#top.page-id-21 .hlt-contact-form label{display:block;position:static;font-family:monospace;font-size:9px;font-weight:400;line-height:1.5;letter-spacing:.1em;color:#777;margin:0 0 6px;}
+#top.page-id-21 .hlt-contact-form label .required{color:#777;}
+#top.page-id-21 .hlt-contact-form input.text_input,#top.page-id-21 .hlt-contact-form select,#top.page-id-21 .hlt-contact-form textarea{font-family:monospace;font-size:15px;line-height:1.5;color:#1a1c1c;background:transparent;border:0;border-bottom:1px solid #777;border-radius:0;box-shadow:none;width:100%;max-width:100%;min-height:48px;padding:14px 0;margin:0;}
+#top.page-id-21 .hlt-contact-form textarea{min-height:164px;resize:vertical;}
+#top.page-id-21 .hlt-contact-form input::placeholder,#top.page-id-21 .hlt-contact-form textarea::placeholder{color:#aaa;opacity:1;}
+#top.page-id-21 .hlt-contact-form input:focus,#top.page-id-21 .hlt-contact-form select:focus,#top.page-id-21 .hlt-contact-form textarea:focus{border-bottom-color:#ff6b00;outline:2px solid #ff6b00;outline-offset:4px;}
+#top.page-id-21 .hlt-contact-form input.button{display:block;width:100%;min-height:64px;padding:20px 12px;margin:0;background:#ff6b00;border:0;border-radius:0;box-shadow:none;color:#fff;font-family:"HLT Contact Epilogue",var(--enfold-font-family-heading),sans-serif;font-weight:900;font-size:clamp(17px,2vw,24px);letter-spacing:.03em;text-transform:uppercase;cursor:pointer;}
+#top.page-id-21 .hlt-contact-form input.button:hover{background:#1a1c1c;}
+#top.page-id-21 .hlt-contact-form .error{border-color:#b30000;}
+#top.page-id-21 .hlt-contact-form .avia-form-success{font-family:var(--enfold-font-family-body),sans-serif;font-size:18px;line-height:1.6;color:#1a1c1c;}
+#top.page-id-21 .hlt-contact-network-status{font-family:monospace;text-align:center;font-size:8px;line-height:1.6;letter-spacing:.08em;color:#888;margin:40px 0 0;}
+#top.page-id-21 #hlt-contact-closing{background:radial-gradient(ellipse at center,#24182e 0,#1a1c1c 75%);color:#fff;border:0;text-align:center;}
+#top.page-id-21 #hlt-contact-closing>.container{width:92%;max-width:1200px;padding:90px 0;}
+#top.page-id-21 .hlt-contact-archive{font-family:monospace;font-size:10px;line-height:1.5;letter-spacing:.4em;color:#fff;margin:0 0 32px;}
+#top.page-id-21 #hlt-contact-closing h2{font-family:"HLT Contact Epilogue",var(--enfold-font-family-heading),sans-serif;font-weight:900;font-size:clamp(32px,5.6vw,76px);line-height:1;letter-spacing:-.055em;color:#fff;margin:0 0 30px;}
+#top.page-id-21 .hlt-contact-closing-note{font-family:monospace;font-size:11px;line-height:1.7;letter-spacing:.12em;color:#c5bdc9;margin:0;}
+#top.page-id-21 #socket{background:#f3f3f4;color:#555;border:0;}
+#top.page-id-21 #socket a{color:#555;}
+@media(max-width:767px){
+#top.page-id-21 #hlt-contact-hero .avia_textblock{padding:36px 0 38px;}
+#top.page-id-21 #hlt-contact-hero h1{font-size:clamp(36px,10.6vw,78px);letter-spacing:-.065em;margin-bottom:24px;}
+#top.page-id-21 .hlt-contact-intro{font-size:11px;letter-spacing:.08em;}
+#top.page-id-21 #hlt-contact-grid>.container{padding:38px 0;}
+#top.page-id-21 #hlt-contact-grid .entry-content-wrapper{grid-template-columns:minmax(0,1fr);gap:36px;}
+#top.page-id-21 .hlt-contact-channels h2{font-size:clamp(26px,6.5vw,40px);}
+#top.page-id-21 .hlt-contact-channel-name{font-size:18px;}
+#top.page-id-21 .hlt-contact-documentation{margin:32px 0;padding:24px;}
+#top.page-id-21 #hlt-contact-closing>.container{padding:64px 0;}
+#top.page-id-21 .hlt-contact-archive{font-size:9px;letter-spacing:.25em;}
+#top.page-id-21 #hlt-contact-closing h2{font-size:clamp(26px,6.6vw,44px);}
+}
+@media(prefers-reduced-motion:reduce){#top.page-id-21 a.hlt-contact-channel{transition:none;}}
+</style>
+<script>
+(function(){function prepareContact(){var section=document.getElementById('hlt-contact-grid');if(!section)return;var form=section.querySelector('form.hlt-contact-form');if(!form)return;var fields=form.querySelectorAll('input.text_input');if(fields[0]){fields[0].placeholder='IDENTIFICAR...';fields[0].autocomplete='name';fields[0].required=true;}if(fields[1]){fields[1].type='email';fields[1].placeholder='DESTINO@RED.HLT';fields[1].autocomplete='email';fields[1].required=true;}var message=form.querySelector('textarea');if(message){message.placeholder='TRANSCRIBIR AQUÍ...';message.required=true;}}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',prepareContact,{once:true});}else{prepareContact();}}());
+</script>
+[/av_codeblock]
+[/av_section]
