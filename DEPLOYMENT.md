@@ -180,3 +180,10 @@ Before any future production SSH action:
 1. Read this file.
 2. Ask the human for the SSH passphrase.
 3. Do not continue with production access until the human provides it.
+
+## Content source rule
+
+- Treat screenshots and design references as visual guidance only.
+- Blog lists must use native queries of published WordPress posts and their real titles, excerpts, featured images and permalinks. Never add filler articles, repeated cards or reference artwork as post content.
+- Contact and other pages must use confirmed business details. Do not copy mock addresses, bios, social accounts, membership offers, or privacy/security claims from a reference.
+- Verify content against WordPress/user-provided data before deployment. The owner reviews appearance from screenshots; browser automation is not required.

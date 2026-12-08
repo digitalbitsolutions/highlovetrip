@@ -1,31 +1,28 @@
 [av_section padding='no-padding' shadow='no-border-styling' bottom_border='no-border-styling' color='main_color' background='bg_color' custom_bg='#ffffff' id='hlt-contact-hero' av_uid='av-hlt-contact-hero' sc_version='1.0']
 [av_textblock av_uid='av-hlt-contact-intro' sc_version='1.0']
 <h1>ESTABLECER<br>CONTACTO</h1>
-<p class="hlt-contact-intro">SIN INTERMEDIARIOS. SIN ARCHIVOS. SOLO COMUNICACIÓN DIRECTA.</p>
+<p class="hlt-contact-intro">PONTE EN CONTACTO CON EL EQUIPO DE HIGH LOVE TRIP.</p>
 [/av_textblock]
 [/av_section]
 [av_section padding='no-padding' shadow='no-border-styling' bottom_border='no-border-styling' color='main_color' background='bg_color' custom_bg='#ffffff' id='hlt-contact-grid' av_uid='av-hlt-contact-grid' sc_version='1.0']
 [av_one_half first custom_class='hlt-contact-channels' av_uid='av-hlt-contact-channels' sc_version='1.0']
 [av_codeblock alb_description='Canales directos de Contacto' av_uid='av-hlt-contact-links' sc_version='1.0']
-<p class="hlt-contact-eyebrow">:: LÍNEAS SEGURAS</p>
-<h2>CANALES DE ACCESO</h2>
-<a class="hlt-contact-channel" href="https://wa.me/34659230344" target="_blank" rel="noopener noreferrer" aria-label="Abrir WhatsApp: +34 659 23 03 44"><span><small>LA VÍA RÁPIDA</small><span class="hlt-contact-channel-name">WHATSAPP [DIRECT]</span></span><span class="hlt-contact-channel-icon" aria-hidden="true">&#8599;</span></a>
+<p class="hlt-contact-eyebrow">:: HIGH LOVE TRIP</p>
+<h2>CANALES DE CONTACTO</h2>
+<a class="hlt-contact-channel" href="https://wa.me/34659230344" target="_blank" rel="noopener noreferrer" aria-label="Abrir WhatsApp: +34 659 23 03 44"><span><small>LA VÍA RÁPIDA</small><span class="hlt-contact-channel-name">WHATSAPP: +34 659 23 03 44</span></span><span class="hlt-contact-channel-icon" aria-hidden="true">&#8599;</span></a>
 <a class="hlt-contact-channel" href="mailto:info@highlovetrip.com"><span><small>CONSULTAS Y ALIANZAS</small><span class="hlt-contact-channel-name">INFO@HIGHLOVETRIP.COM</span></span><span class="hlt-contact-channel-icon" aria-hidden="true">&#9993;</span></a>
 [/av_codeblock]
 [av_textblock custom_class='hlt-contact-documentation' av_uid='av-hlt-contact-documentation' sc_version='1.0']
-<h3>DOCUMENTACIÓN TÉCNICA</h3>
-<p>TODA COMUNICACIÓN ES TRATADA COMO UN ARTEFACTO ÚNICO. AL ENVIAR SEÑAL, ACEPTAS QUE TU INTENCIÓN ES LA ÚNICA HUELLA NECESARIA. NO MANTENEMOS REGISTROS PERSISTENTES MÁS ALLÁ DE LA RESOLUCIÓN DE LA CONSULTA.</p>
-[/av_textblock]
-[av_textblock custom_class='hlt-contact-frequency' av_uid='av-hlt-contact-frequency' sc_version='1.0']
-<img src="/wp-content/uploads/hlt-contact/contact-frequency.png" alt="Formas concéntricas con reflejos violetas y azules" width="512" height="512" loading="lazy" decoding="async" />
+<h3>CONSULTAS</h3>
+<p>PUEDES ESCRIBIRNOS POR WHATSAPP, CORREO ELECTRÓNICO O A TRAVÉS DEL FORMULARIO DE CONTACTO.</p>
 [/av_textblock]
 [/av_one_half]
 [av_one_half custom_class='hlt-contact-form-panel' av_uid='av-hlt-contact-form-panel' sc_version='1.0']
-[av_contact title='' button='ENVIAR SEÑAL' on_send='' sent='Gracias. Tu señal ha sido enviada. Te responderemos lo antes posible.' with_errors='yes' captcha='' email='info@highlovetrip.com' from_email='info@highlovetrip.com' subject='HLT TEAM' autoresponder_email='info@highlovetrip.com' autorespond='' hide_labels='' custom_class='hlt-contact-form' aria_label='Enviar una consulta al equipo HLT' av_uid='av-mohfvtxj' sc_version='1.0']
-[av_contact_field type='text' label='ID_USUARIO / NOMBRE' check='is_empty' width='' av_uid='av-mohfmsqx' sc_version='1.0'][/av_contact_field]
-[av_contact_field type='text' label='COORDENADAS / EMAIL' check='is_email' width='' av_uid='av-mohfn937' sc_version='1.0'][/av_contact_field]
-[av_contact_field type='select' label='NATURALEZA DE LA SEÑAL' options='ADQUISICIÓN SHOP,CONSULTA DE FRECUENCIA,ALIANZA ESTRATÉGICA,ERROR DE ARCHIVO' check='is_empty' width='' av_uid='av-mohfny5v' sc_version='1.0'][/av_contact_field]
-[av_contact_field type='textarea' label='INTENCIÓN / MENSAJE' check='is_empty' width='' av_uid='av-mohft1i3' sc_version='1.0'][/av_contact_field]
+[av_contact title='' button='ENVIAR MENSAJE' on_send='' sent='Gracias. Tu mensaje ha sido enviado.' with_errors='yes' captcha='' email='info@highlovetrip.com' from_email='info@highlovetrip.com' subject='HLT TEAM' autoresponder_email='info@highlovetrip.com' autorespond='' hide_labels='' custom_class='hlt-contact-form' aria_label='Enviar una consulta al equipo HLT' av_uid='av-mohfvtxj' sc_version='1.0']
+[av_contact_field type='text' label='NOMBRE' check='is_empty' width='' av_uid='av-mohfmsqx' sc_version='1.0'][/av_contact_field]
+[av_contact_field type='text' label='EMAIL' check='is_email' width='' av_uid='av-mohfn937' sc_version='1.0'][/av_contact_field]
+[av_contact_field type='select' label='MOTIVO DE LA CONSULTA' options='Consulta general,Productos y pedidos,Colaboraciones' check='is_empty' width='' av_uid='av-mohfny5v' sc_version='1.0'][/av_contact_field]
+[av_contact_field type='textarea' label='MENSAJE' check='is_empty' width='' av_uid='av-mohft1i3' sc_version='1.0'][/av_contact_field]
 [/av_contact]
 [av_textblock custom_class='hlt-contact-network-status' av_uid='av-hlt-contact-network' sc_version='1.0']
 <p>CANAL DIRECTO CON EL EQUIPO HLT</p>
@@ -34,9 +31,9 @@
 [/av_section]
 [av_section padding='no-padding' shadow='no-border-styling' bottom_border='no-border-styling' color='main_color' background='bg_color' custom_bg='#1a1c1c' id='hlt-contact-closing' av_uid='av-hlt-contact-closing' sc_version='1.0']
 [av_textblock av_uid='av-hlt-contact-closing-text' sc_version='1.0']
-<p class="hlt-contact-archive">HLT DATA ARCHIVE // 2026</p>
-<h2>AMULETUM ES SOLO EL<br>PRINCIPIO...</h2>
-<p class="hlt-contact-closing-note">NO DEJES RASTRO, SOLO TU INTENCIÓN.</p>
+<p class="hlt-contact-archive">HIGH LOVE TRIP</p>
+<h2>ESTAMOS EN<br>CONTACTO</h2>
+<p class="hlt-contact-closing-note">WHATSAPP Y CORREO ELECTRÓNICO</p>
 [/av_textblock]
 [av_codeblock alb_description='Acabado de Contacto, limitado a esta página. Formulario nativo de Enfold.' av_uid='av-hlt-contact-styles' sc_version='1.0']
 <style>
@@ -63,8 +60,6 @@
 #top.page-id-21 .hlt-contact-documentation{border:1px solid #eee;background:#fafafa;padding:28px 30px;margin:48px 0;}
 #top.page-id-21 .hlt-contact-documentation h3{font-family:monospace;font-size:9px;font-weight:400;line-height:1.5;letter-spacing:.08em;color:#777;margin:0 0 20px;}
 #top.page-id-21 .hlt-contact-documentation p{font-family:monospace;font-size:12px;line-height:1.75;color:#1a1c1c;margin:0;}
-#top.page-id-21 .hlt-contact-frequency img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;}
-#top.page-id-21 .hlt-contact-frequency p{margin:0;}
 #top.page-id-21 #hlt-contact-grid .hlt-contact-form-panel{background:#f9f9f9;padding:clamp(28px,3.8vw,52px);}
 #top.page-id-21 .hlt-contact-form{margin:0;}
 #top.page-id-21 .hlt-contact-form fieldset{margin:0;padding:0;}
@@ -103,7 +98,7 @@
 @media(prefers-reduced-motion:reduce){#top.page-id-21 a.hlt-contact-channel{transition:none;}}
 </style>
 <script>
-(function(){function prepareContact(){var section=document.getElementById('hlt-contact-grid');if(!section)return;var form=section.querySelector('form.hlt-contact-form');if(!form)return;var fields=form.querySelectorAll('input.text_input');if(fields[0]){fields[0].placeholder='IDENTIFICAR...';fields[0].autocomplete='name';fields[0].required=true;}if(fields[1]){fields[1].type='email';fields[1].placeholder='DESTINO@RED.HLT';fields[1].autocomplete='email';fields[1].required=true;}var message=form.querySelector('textarea');if(message){message.placeholder='TRANSCRIBIR AQUÍ...';message.required=true;}}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',prepareContact,{once:true});}else{prepareContact();}}());
+(function(){function prepareContact(){var section=document.getElementById('hlt-contact-grid');if(!section)return;var form=section.querySelector('form.hlt-contact-form');if(!form)return;var fields=form.querySelectorAll('input.text_input');if(fields[0]){fields[0].placeholder='Tu nombre';fields[0].autocomplete='name';fields[0].required=true;}if(fields[1]){fields[1].type='email';fields[1].placeholder='Tu correo electrónico';fields[1].autocomplete='email';fields[1].required=true;}var message=form.querySelector('textarea');if(message){message.placeholder='Escribe tu mensaje';message.required=true;}}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',prepareContact,{once:true});}else{prepareContact();}}());
 </script>
 [/av_codeblock]
 [/av_section]

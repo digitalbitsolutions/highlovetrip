@@ -1,40 +1,26 @@
 [av_section padding='no-padding' shadow='no-border-styling' bottom_border='no-border-styling' color='main_color' background='bg_color' custom_bg='#ffffff' id='hlt-blog-hero' av_uid='av-hlt-blog-hero' sc_version='1.0']
 [av_textblock av_uid='av-hlt-blog-intro' sc_version='1.0']
-<p class="hlt-blog-project">PROJECT ID: AMULETUM_001</p>
-<h1>ARCHIVOS DE<br>LA<br>RESISTENCIA:<br>AMULETUM</h1>
-<div class="hlt-blog-summary"><p>ELEVA TUS EMOCIONES EN LO MÁS ALTO DE TU VIAJE HUMANO. UNA CONVERGENCIA DE FRECUENCIAS Y ANONIMATO CONSCIENTE.</p><span class="hlt-blog-status">STATUS: TRANSMITTING</span></div>
+<p class="hlt-blog-project">HIGH LOVE TRIP</p>
+<h1>BLOG<br>HLT</h1>
+<div class="hlt-blog-summary"><p>ARTÍCULOS PUBLICADOS EN HIGH LOVE TRIP.</p></div>
 [/av_textblock]
 [/av_section]
 [av_section padding='no-padding' shadow='no-border-styling' bottom_border='no-border-styling' color='main_color' background='bg_color' custom_bg='#f9f9f9' id='hlt-blog-archive' av_uid='av-hlt-blog-archive' sc_version='1.0']
-[av_codeblock alb_description='Archivo visual de ocho frecuencias' av_uid='av-hlt-blog-grid' sc_version='1.0']
-<div class="hlt-archive-grid">
-<a class="hlt-archive-card" href="/amuletum/" aria-label="FRECUENCIAS - leer Amuletum"><img src="/wp-content/uploads/hlt-blog/archive-01.png" alt="Textura clara de algodón y frecuencias" width="512" height="512" loading="lazy" decoding="async" /><span class="hlt-archive-label">P-01 :: FRECUENCIAS</span><span class="hlt-archive-open">ABRIR ARCHIVO &#8599;</span></a>
-<a class="hlt-archive-card" href="/amuletum/" aria-label="SEMIÓTICA OCULTISTA - leer Amuletum"><img src="/wp-content/uploads/hlt-blog/archive-02.png" alt="Geometría simbólica en blanco y negro" width="512" height="512" loading="lazy" decoding="async" /><span class="hlt-archive-label">P-02 :: SEMIÓTICA OCULTISTA</span><span class="hlt-archive-open">ABRIR ARCHIVO &#8599;</span></a>
-<a class="hlt-archive-card" href="/amuletum/" aria-label="ANONIMATO CONSCIENTE - leer Amuletum"><img src="/wp-content/uploads/hlt-blog/archive-03.png" alt="Textura oscura con puntos de luz" width="512" height="512" loading="lazy" decoding="async" /><span class="hlt-archive-label">P-03 :: ANONIMATO CONSCIENTE</span><span class="hlt-archive-open">ABRIR ARCHIVO &#8599;</span></a>
-<a class="hlt-archive-card" href="/amuletum/" aria-label="CONVERGENCIA - leer Amuletum"><img src="/wp-content/uploads/hlt-blog/archive-04.png" alt="Remolino de formas cálidas y violetas" width="512" height="512" loading="lazy" decoding="async" /><span class="hlt-archive-label">P-04 :: CONVERGENCIA</span><span class="hlt-archive-open">ABRIR ARCHIVO &#8599;</span></a>
-<a class="hlt-archive-card" href="/amuletum/" aria-label="INTELIGENCIA EMOCIONAL - leer Amuletum"><img src="/wp-content/uploads/hlt-blog/archive-05.png" alt="Silueta ante un triángulo de luz" width="512" height="512" loading="lazy" decoding="async" /><span class="hlt-archive-label">P-05 :: INTELIGENCIA EMOCIONAL</span><span class="hlt-archive-open">ABRIR ARCHIVO &#8599;</span></a>
-<a class="hlt-archive-card" href="/amuletum/" aria-label="SEÑAL - leer Amuletum"><img src="/wp-content/uploads/hlt-blog/archive-06.png" alt="Ondas en un osciloscopio" width="512" height="512" loading="lazy" decoding="async" /><span class="hlt-archive-label">P-06 :: SEÑAL</span><span class="hlt-archive-open">ABRIR ARCHIVO &#8599;</span></a>
-<a class="hlt-archive-card" href="/amuletum/" aria-label="CÓDICE - leer Amuletum"><img src="/wp-content/uploads/hlt-blog/archive-07.png" alt="Formas angulares y cristalinas" width="512" height="512" loading="lazy" decoding="async" /><span class="hlt-archive-label">P-07 :: CÓDICE</span><span class="hlt-archive-open">ABRIR ARCHIVO &#8599;</span></a>
-<a class="hlt-archive-card" href="/amuletum/" aria-label="AMULETO - leer Amuletum"><img src="/wp-content/uploads/hlt-blog/archive-08.png" alt="Escultura orgánica blanca" width="512" height="512" loading="lazy" decoding="async" /><span class="hlt-archive-label">P-08 :: AMULETO</span><span class="hlt-archive-open">ABRIR ARCHIVO &#8599;</span></a>
-<div class="hlt-archive-more"><h2>MÁS<br>ARCHIVOS</h2><p>EXPLORA LAS FRECUENCIAS Y EL UNIVERSO DE AMULETUM.</p><a href="/amuletum/">EXPLORAR ARCHIVO</a></div>
-</div>
-[/av_codeblock]
+[av_blog blog_type='posts' post_type='post' blog_style='blog-grid' columns='4' items='12' paginate='yes' categories='' contents='excerpt_read_more' preview_mode='auto' image_size='portfolio' offset='0' custom_class='hlt-real-posts' av_uid='av-hlt-real-posts' sc_version='1.0']
 [/av_section]
 [av_section padding='no-padding' shadow='no-border-styling' bottom_border='no-border-styling' color='main_color' background='bg_color' custom_bg='#f3f3f4' id='hlt-blog-bio' av_uid='av-hlt-blog-bio' sc_version='1.0']
 [av_one_half first custom_class='hlt-blog-bio-copy' av_uid='av-hlt-blog-bio-copy' sc_version='1.0']
 [av_textblock av_uid='av-hlt-blog-bio-text' sc_version='1.0']
-<h2>BIO-RESUMEN</h2>
-<p>HLT es un movimiento social reformista nacido en el corazón de <span class="hlt-blog-violet">Barcelona</span>. Operamos desde las sombras de la modernidad para re-indexar la experiencia humana a través de frecuencias curadas.</p>
-<p>Nuestra base en <span class="hlt-blog-orange">Plaza España (08015)</span> sirve como el punto de convergencia física para el intercambio de amuletos y la distribución de señal. No somos una marca; somos un registro clínico del despertar emocional.</p>
-<div class="hlt-blog-tags"><span>:: SOCIAL REFORM</span><span>:: BCN DISTRICT</span><span>:: FREQUENCY OPS</span></div>
+<h2>HIGH LOVE TRIP</h2>
+<p>Consulta los artículos publicados en nuestro Blog y la colección disponible en la tienda.</p>
+<p><a href="/tienda/">VER TIENDA</a> &nbsp; / &nbsp; <a href="/contact/">CONTACTO</a></p>
 [/av_textblock]
 [/av_one_half]
 [av_one_half custom_class='hlt-blog-channels' av_uid='av-hlt-blog-channels' sc_version='1.0']
 [av_codeblock alb_description='Canales directos del archivo' av_uid='av-hlt-blog-direct' sc_version='1.0']
 <h2>CANALES DIRECTOS</h2>
-<a class="hlt-blog-channel" href="https://wa.me/34659230344" target="_blank" rel="noopener noreferrer"><span><small>HAND-OFF LOGISTICS</small>WHATSAPP // DIRECT</span><span aria-hidden="true">&#8599;</span></a>
-<a class="hlt-blog-channel" href="mailto:info@highlovetrip.com"><span><small>CORRESPONDENCIA DIRECTA</small>INFO@HIGHLOVETRIP.COM</span><span aria-hidden="true">&#8599;</span></a>
-<a class="hlt-blog-channel" href="https://www.google.com/maps/search/?api=1&amp;query=Plaza+Espa%C3%B1a+08015+Barcelona" target="_blank" rel="noopener noreferrer"><span><small>PHYSICAL LOCATION</small>PLAZA ESPAÑA, 08015</span><span aria-hidden="true">&#9679;</span></a>
+<a class="hlt-blog-channel" href="https://wa.me/34659230344" target="_blank" rel="noopener noreferrer"><span><small>WHATSAPP</small>+34 659 23 03 44</span><span aria-hidden="true">&#8599;</span></a>
+<a class="hlt-blog-channel" href="mailto:info@highlovetrip.com"><span><small>EMAIL</small>INFO@HIGHLOVETRIP.COM</span><span aria-hidden="true">&#8599;</span></a>
 <a class="hlt-blog-contact-button" href="/contact/">ESTABLECER CONTACTO</a>
 [/av_codeblock]
 [/av_one_half]
@@ -49,24 +35,9 @@
 #top #hlt-blog-hero h1{font-family:"HLT Archive Epilogue",var(--enfold-font-family-heading),sans-serif;font-weight:900;font-size:clamp(40px,14vw,200px);letter-spacing:-.07em;line-height:1.03;color:#1a1c1c;margin:0;text-transform:uppercase;overflow-wrap:normal;}
 #top #hlt-blog-hero .hlt-blog-summary{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;margin-top:48px;}
 #top #hlt-blog-hero .hlt-blog-summary p{max-width:510px;font-family:monospace;font-size:clamp(12px,1.3vw,18px);line-height:1.4;color:#1a1c1c;margin:0;}
-#top #hlt-blog-hero .hlt-blog-status{font-family:monospace;font-size:8px;letter-spacing:.05em;color:#999;white-space:nowrap;}
-#top #hlt-blog-hero .hlt-blog-status:after{content:"";display:block;width:45px;height:1px;background:#ff6b00;margin:9px 0 0 auto;}
-#top #hlt-blog-archive>.container{width:100%;max-width:none;padding:0;}
+#top #hlt-blog-archive>.container{width:96%;max-width:1800px;padding:0 0 48px;}
 #top #hlt-blog-archive .avia_textblock{margin:0;}
-#top #hlt-blog-archive .hlt-archive-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;}
-#top #hlt-blog-archive .hlt-archive-card{position:relative;display:block;aspect-ratio:1;min-width:0;overflow:hidden;background:#000;color:#fff;text-decoration:none;}
-#top #hlt-blog-archive .hlt-archive-card img{display:block;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.15);opacity:.88;transition:transform .35s,opacity .35s;}
-#top #hlt-blog-archive .hlt-archive-card:nth-child(4) img{filter:none;}
-#top #hlt-blog-archive .hlt-archive-label{position:absolute;top:0;left:0;z-index:1;max-width:100%;padding:7px 8px;background:#000;color:#fff;font-family:monospace;font-size:clamp(7px,.65vw,11px);line-height:1.4;}
-#top #hlt-blog-archive .hlt-archive-open{position:absolute;left:14px;right:14px;bottom:14px;padding:14px 8px;text-align:center;background:#ff6b00;color:#1a1c1c;font-family:monospace;font-size:12px;opacity:0;transform:translateY(6px);transition:opacity .2s,transform .2s;}
-#top #hlt-blog-archive .hlt-archive-card:hover img,#top #hlt-blog-archive .hlt-archive-card:focus-visible img{opacity:1;transform:scale(1.035);}
-#top #hlt-blog-archive .hlt-archive-card:hover .hlt-archive-open,#top #hlt-blog-archive .hlt-archive-card:focus-visible .hlt-archive-open{opacity:1;transform:translateY(0);}
 #top #hlt-blog-archive a:focus-visible{outline:3px solid #ff6b00;outline-offset:-3px;}
-#top #hlt-blog-archive .hlt-archive-more{display:flex;flex-direction:column;align-items:center;justify-content:center;aspect-ratio:1;padding:30px 20px;background:#f3f3f4;border-right:1px solid #ddd;text-align:center;color:#1a1c1c;}
-#top #hlt-blog-archive .hlt-archive-more h2{font-family:"HLT Archive Epilogue",var(--enfold-font-family-heading),sans-serif;font-weight:900;font-size:clamp(20px,2.7vw,38px);letter-spacing:-.055em;line-height:1.1;color:#1a1c1c;margin:0 0 18px;}
-#top #hlt-blog-archive .hlt-archive-more p{font-family:monospace;font-size:clamp(8px,.7vw,11px);line-height:1.6;letter-spacing:.02em;max-width:200px;margin:0 0 20px;}
-#top #hlt-blog-archive .hlt-archive-more a{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:8px 18px;border:1px solid #777;color:#1a1c1c;background:transparent;font-family:monospace;font-size:9px;line-height:1.4;text-decoration:none;}
-#top #hlt-blog-archive .hlt-archive-more a:hover{background:#1a1c1c;color:#fff;}
 #top #hlt-blog-bio{background:#f3f3f4;color:#1a1c1c;border-top:1px solid #999;}
 #top #hlt-blog-bio>.container{width:85%;max-width:1440px;padding:76px 0 82px;}
 #top #hlt-blog-bio .entry-content-wrapper{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:clamp(40px,7vw,110px);}
@@ -75,10 +46,6 @@
 #top #hlt-blog-bio h2{font-family:"HLT Archive Epilogue",var(--enfold-font-family-heading),sans-serif;font-weight:900;letter-spacing:-.06em;line-height:1.1;color:#1a1c1c;}
 #top #hlt-blog-bio .hlt-blog-bio-copy h2{font-size:clamp(30px,5vw,68px);margin:0 0 34px;}
 #top #hlt-blog-bio .hlt-blog-bio-copy p{font-family:monospace;font-size:clamp(11px,1vw,15px);line-height:1.8;letter-spacing:.02em;margin:0 0 24px;}
-#top #hlt-blog-bio .hlt-blog-violet{color:#6f00c8;}
-#top #hlt-blog-bio .hlt-blog-orange{color:#a04100;}
-#top #hlt-blog-bio .hlt-blog-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px;}
-#top #hlt-blog-bio .hlt-blog-tags span{font-family:monospace;font-size:8px;line-height:1.5;padding:6px 9px;border:1px solid #999;background:#fff;}
 #top #hlt-blog-bio .hlt-blog-channels{background:#fff;border:1px solid #e7e7e7;padding:clamp(24px,2.5vw,40px);}
 #top #hlt-blog-bio .hlt-blog-channels h2{font-size:clamp(21px,2.5vw,34px);margin:0 0 24px;}
 #top #hlt-blog-bio .hlt-blog-channel{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;margin:0;padding:14px 0 12px;border-bottom:1px solid #777;text-decoration:none;color:#1a1c1c;font-family:monospace;font-size:clamp(12px,1.2vw,17px);line-height:1.6;overflow-wrap:anywhere;}
@@ -95,22 +62,26 @@
 #top #hlt-blog-hero h1{font-size:13.6vw;letter-spacing:-.07em;}
 #top #hlt-blog-hero .hlt-blog-summary{margin-top:32px;gap:20px;align-items:start;flex-direction:column;}
 #top #hlt-blog-hero .hlt-blog-summary p{font-size:12px;max-width:360px;}
-#top #hlt-blog-hero .hlt-blog-status{align-self:flex-end;font-size:7px;}
-#top #hlt-blog-archive .hlt-archive-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
-#top #hlt-blog-archive .hlt-archive-label{font-size:7px;padding:5px;}
-#top #hlt-blog-archive .hlt-archive-more{padding:20px 14px;}
-#top #hlt-blog-archive .hlt-archive-more h2{font-size:24px;}
-#top #hlt-blog-archive .hlt-archive-more p{font-size:9px;}
 #top #hlt-blog-bio>.container{width:90%;padding:48px 0;}
 #top #hlt-blog-bio .entry-content-wrapper{grid-template-columns:minmax(0,1fr);gap:38px;}
 #top #hlt-blog-bio .hlt-blog-bio-copy h2{font-size:40px;margin-bottom:26px;}
 #top #hlt-blog-bio .hlt-blog-bio-copy p{font-size:12px;}
-#top #hlt-blog-bio .hlt-blog-tags{margin-top:28px;}
 #top #hlt-blog-bio .hlt-blog-channels h2{font-size:26px;}
 #top #hlt-blog-bio .hlt-blog-channel{font-size:14px;}
 }
-@media(hover:none){#top #hlt-blog-archive .hlt-archive-open{opacity:1;transform:none;padding:8px;font-size:9px;left:8px;right:8px;bottom:8px;}}
-@media(prefers-reduced-motion:reduce){#top #hlt-blog-archive .hlt-archive-card img,#top #hlt-blog-archive .hlt-archive-open{transition:none;}}
+
+#top #hlt-blog-archive .avia-content-slider{margin:0;}
+#top #hlt-blog-archive .slide-entry-wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;float:none;margin:0;}
+#top #hlt-blog-archive .slide-entry{float:none;width:auto;margin:0;min-width:0;}
+#top #hlt-blog-archive .slide-image{display:block;border-radius:0;margin:0;aspect-ratio:1;overflow:hidden;}
+#top #hlt-blog-archive .slide-image img{display:block;width:100%;height:100%;object-fit:cover;border-radius:0;}
+#top #hlt-blog-archive .slide-content{padding:24px 18px;background:#fff;}
+#top #hlt-blog-archive .slide-entry-title{font-family:"HLT Archive Epilogue",var(--enfold-font-family-heading),sans-serif;font-size:clamp(20px,2vw,30px);letter-spacing:-.04em;line-height:1.2;}
+#top #hlt-blog-archive .slide-entry-excerpt{font-family:var(--enfold-font-family-body),sans-serif;font-size:14px;line-height:1.7;margin-top:12px;}
+#top #hlt-blog-archive .slide-entry-title a{color:#1a1c1c;}
+#top #hlt-blog-archive .slide-entry-title a:hover{color:#a04100;}
+@media(max-width:767px){#top #hlt-blog-archive .slide-entry-wrap{grid-template-columns:repeat(2,minmax(0,1fr));}#top #hlt-blog-archive .slide-content{padding:20px 12px;}}
+@media(max-width:480px){#top #hlt-blog-archive .slide-entry-wrap{grid-template-columns:minmax(0,1fr);}}
 </style>
 [/av_codeblock]
 [/av_section]
